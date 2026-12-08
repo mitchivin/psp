@@ -4,13 +4,14 @@ A PSP-3000 for the browser and a desktop widget for Windows that plays the PSP a
 
 **[Download for Windows](https://github.com/mitchivin/psp/releases/latest) · [Open live demo](https://mitchivin.github.io/psp/) · [Explore in DoodleDev](https://doodledev.app/builds/#psp)**
 
-Current release: **0.0.1**. Free to use. Works on desktop computers.
+Current release: **0.0.2**. Free to use. Works on desktop computers.
 
 ![PSP showing its boot screen](assets/psp-boot-device-1920x1080.webp)
 
 ## Features
 
-- **Your own games.** Choose **Game > Import Games** and pick a folder of PSP or PS1 games. No games are included.
+- **Your own games.** Choose **Game > Import Games** and pick a folder of PSP or PS1 games. No other games are included.
+- **Rugby 08.** In the Game column. Press ✕ on it once to install it, then ✕ plays it. It needs the internet.
 - **Home menu.** Settings, Game and Network columns on the PSP's own screen, with a game's icon, background and music where it has them.
 - **Saves.** Games save as they do on a PSP, and Saved Data Utility lists and deletes them.
 - **Save states.** PS1 games have three Save State slots in the PS button menu.
