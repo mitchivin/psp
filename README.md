@@ -4,7 +4,7 @@ A PSP-3000 for the browser and a desktop widget for Windows that plays the PSP a
 
 **[Download for Windows](https://github.com/mitchivin/psp/releases/latest) · [Open live demo](https://mitchivin.github.io/psp/) · [Explore in DoodleDev](https://doodledev.app/builds/#psp)**
 
-Current release: **0.0.2**. Free to use. Works on desktop computers.
+Current release: **0.0.3**. Free to use. Works on desktop computers.
 
 ![PSP showing its boot screen](assets/psp-boot-device-1920x1080.webp)
 
