@@ -53,16 +53,19 @@ Current release: **0.0.2**. Free to use. Works on desktop computers.
 2. Slide the power switch up.
 3. Choose **Game > Import Games** and pick the folder your games are in.
 
-This repository contains public product information and release downloads. The application source is not published here. The emulator inside it is open source, and the [Licences page](https://mitchivin.github.io/psp/licences.html) has its licences and source.
+This repository contains public product information and release downloads. The application source is not published here. The MIT licence here covers the PSP's own code and this repository. The emulator inside it (EmulatorJS with its PPSSPP and PCSX ReARMed cores) is under the GNU GPL, versions 2 and 3, the screen font is under the SIL Open Font License 1.1, and the [Licences page](https://mitchivin.github.io/psp/licences.html) has each licence and the emulator's source.
 
 ## Related
 
 - [DoodleDev](https://github.com/mitchivin/doodledev)
+- [Game Boy](https://github.com/mitchivin/game-boy)
 - [Game Boy Color](https://github.com/mitchivin/game-boy-color)
+- [BUDDY](https://github.com/mitchivin/gbc-buddy)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [iPod Original](https://github.com/mitchivin/ipod-original)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
 - [OP-1 Field](https://github.com/mitchivin/te-op1-field)
+- [Rugby 08](https://github.com/mitchivin/rugby08)
 - [Frostbolt Player](https://github.com/mitchivin/frostbolt-player)
 - [MitchIvin XP](https://mitchivin.com/)
 
