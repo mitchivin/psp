@@ -36,7 +36,7 @@ Current release: **0.0.3**. Free to use. Works on desktop computers.
 | E | R |
 | I, J, K, L | Analog stick |
 | Alt | Start |
-| Ctrl | Select |
+| Backspace (Ctrl in the 0.0.3 download) | Select |
 | Esc | PS button |
 
 ## Get started
